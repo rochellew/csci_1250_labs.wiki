@@ -14,7 +14,7 @@ So, chekc out the instructions below to get started.
 1. Create a folder called `lab3` wherever you are keeping your work for CSCI 1250
 2. Open that folder in VS Code
 3. Once opened, create a file called `last_first_lab3.py`, replacing `last` and `first` with your last and first name, respectively
-    - E.g., if your name is John Cena, you'd call your file `cena_john_lab2.py`. 
+    - E.g., if your name is John Cena, you'd call your file `cena_john_lab3.py`. 
 4. Copy the code shown below and paste it into your `.py` file
     - _Note: Click the little clipboard icon to copy it all at once without the need to highlight_
 5. Read through the code -- there will be some errors; we're gonna fix those, so don't worry!
