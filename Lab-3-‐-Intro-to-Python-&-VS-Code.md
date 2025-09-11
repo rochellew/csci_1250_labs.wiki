@@ -7,7 +7,7 @@ This lab is designed to familiarize you with navigating a Python application wit
 
 While it is NOT important or imperative that you understand every little thing this program does (hell, we have only talked about `print()` so far), I want you all to feel comfortable navigating a program and modifying it to do what you need.
 
-So, chekc out the instructions below to get started. 
+So, check out the instructions below to get started. 
 
 ## Instructions
 
