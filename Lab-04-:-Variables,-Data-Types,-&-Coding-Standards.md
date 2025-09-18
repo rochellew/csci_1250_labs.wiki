@@ -1,6 +1,8 @@
 # Instructions
 
-Create a file called ```Last_First_Assignment_4.py```, replacing ```Last``` and ```First``` with your last and first name, respectively. 
+
+1. Locate the folder in which you are putting your code for this course.
+2. Create a file called ```Last_First_Assignment_4.py```, replacing ```Last``` and ```First``` with your last and first name, respectively. 
 
 In this file, write a program that contains the following functionalities. 
 
