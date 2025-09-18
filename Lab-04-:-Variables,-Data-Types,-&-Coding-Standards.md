@@ -16,6 +16,7 @@ Demonstrate each of the following functionalities with at least one statement _*
 * Demonstrate subtraction (```-```)
 * Demonstrate floating-point division (```/```)
 * Demonstrate integer division (```//```)
+* Demonstrate exponentiation (is this a word???) (```**```)
 * Demonstrate modulo (```%```)
 
 ## String Manipulation
