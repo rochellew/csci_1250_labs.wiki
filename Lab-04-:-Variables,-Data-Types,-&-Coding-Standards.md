@@ -36,6 +36,7 @@ Programmer Name: Bob Ross
 Assignment: Lab 04 
 Created: 09/15/2025
 """
+
 ############################
 # Math on Numeric Variables
 ############################
