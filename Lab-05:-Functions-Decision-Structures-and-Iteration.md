@@ -44,7 +44,6 @@ Write a program (called _constellation.py_). **In a multi-line comment, write ou
 
 # Submission
 Submit the following Python files to the DropBox on D2L by the specified due date.
-* _bone_collector.py_
 * _steam_train.py_
 * _temperature_table.py_
 * _constellation.py_
