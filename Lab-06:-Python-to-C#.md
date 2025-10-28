@@ -18,11 +18,6 @@ Cipher:  C I P H E R A B D F G J K L M N O Q S T U V W X Y Z
 
 So "HELLO" encrypts to "BEJJM" and "WORLD" encrypts to "VMQJP".
 
-**Key advantages over Caesar cipher:**
-- 26! possible cipher alphabets (vs. only 25 for Caesar)
-- Much harder to crack with frequency analysis alone
-- More secure while still being relatively simple to implement
-
 ## Instructions
 The following code demonstrates the use of a substitution cipher and is written in `Python`. Your task is to convert this code from a `.py` program to a Dotnet application. 
 
